@@ -39,8 +39,7 @@ model IndirectDry "Indirect dry evaporative cooler"
     Buildings.Fluid.Humidifiers.EvaporativeCoolers.RigidMediaPad.Data.Generic
     "Record with performance data for rigid media pads" annotation (
       choicesAllMatching=true, Placement(transformation(extent={{-20,-40},{0,-20}})));
-  parameter Buildings.Fluid.Humidifiers.EvaporativeCoolers.DryCoil.Data.Generic
-    dat(
+  parameter DryCoil.Data.Generic dat(
     Q_flow_nominal=-m1_flow_nominal*4200*(35 - 30),
     TCooIn_nominal=308.15,
     TCooOut_nominal=303.15,
@@ -152,7 +151,7 @@ protected
     "Direct evaporative cooler for representing the cooling effect on the secondary air"
     annotation (Placement(transformation(origin={-10,-60}, extent={{-10,-10},{
             10,10}})));
-  Buildings.Fluid.Humidifiers.EvaporativeCoolers.DryCoil.DryCoil dryCoil(
+  DryCoil.DryCoil dryCoil(
     redeclare package Medium1 = Medium1,
     redeclare package Medium2 = Medium2,
     dat=dat)

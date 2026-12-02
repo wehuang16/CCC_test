@@ -33,8 +33,7 @@ model IndirectDryTest1 "Indirect dry evaporative cooler"
     "Record with performance data for evaporative pads"
     annotation (choicesAllMatching=true,
       Placement(transformation(extent={{-60,-40},{-40,-20}})));
-  parameter Buildings.Fluid.Humidifiers.EvaporativeCoolers.DryCoil.Data.Generic
-    dat(
+  parameter archived_20261130.DryCoil.Data.Generic dat(
     Q_flow_nominal=-m1_flow_nominal*4200*(35 - 30),
     TCooIn_nominal=308.15,
     TCooOut_nominal=303.15,

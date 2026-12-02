@@ -3,8 +3,8 @@ model DryCoil "Dry coil model based on epsilon-NTU relation"
   extends CCC_test.EvaporativeCooler.archived_20261114.CoolingTower(
     final m_flow_nominal = dat.Q_flow_nominal / cp_default / (dat.TCooOut_nominal - dat.TCooIn_nominal),
     final dp_nominal = dat.dp_nominal);
-  parameter Buildings.Fluid.Humidifiers.EvaporativeCoolers.DryCoil.Data.Generic
-    dat "Performance data record"
+  parameter archived_20261130.DryCoil.Data.Generic dat
+    "Performance data record"
     annotation (Placement(transformation(extent={{-10,70},{10,90}})));
   parameter Real yMin(min=0.01, max=1, final unit="1") = 0.3
     "Minimum control signal until fan is switched off (used for smoothing
@@ -40,7 +40,7 @@ protected
     Placement(transformation(extent = {{-70, 36}, {-50, 54}})));
   Modelica.Blocks.Sources.RealExpression mCoo_flow(final y = port_a.m_flow) "Cooling fluid mass flow rate" annotation(
     Placement(transformation(extent = {{-70, 20}, {-50, 38}})));
-  Buildings.Fluid.Humidifiers.EvaporativeCoolers.DryCoil.BaseClasses.DryCoil per(
+  archived_20261130.DryCoil.BaseClasses.DryCoil per(
     redeclare final package Medium = Medium,
     final dat=dat,
     final m_flow_nominal=m_flow_nominal,

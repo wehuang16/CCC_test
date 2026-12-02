@@ -15,19 +15,16 @@ model DryCoilValidation "Validation for the dry coil model"
     "Nominal pressure difference of water side"
     annotation (Dialog(group="Nominal condition"));
 
-  parameter Buildings.Fluid.Humidifiers.EvaporativeCoolers.DryCoil.Data.Generic dat(
+  parameter archived_20261130.DryCoil.Data.Generic dat(
     Q_flow_nominal=-m_flow_nominal*4200*(35 - 30),
     TCooIn_nominal=308.15,
     TCooOut_nominal=303.15,
     dp_nominal=dp_nominal,
-    TAirIn_nominal=298.15)
-    "Performance data for dry coil"
+    TAirIn_nominal=298.15) "Performance data for dry coil"
     annotation (Placement(transformation(extent={{0,20},{20,40}})));
 
-  Buildings.Fluid.Humidifiers.EvaporativeCoolers.DryCoil.DryCoil dryCoi(
-    redeclare final package Medium = MediumW,
-    final dat=dat)
-    "Dry coil"
+  archived_20261130.DryCoil.DryCoil dryCoi(redeclare final package Medium =
+        MediumW, final dat=dat) "Dry coil"
     annotation (Placement(transformation(extent={{-10,-10},{10,10}})));
 
   Buildings.Fluid.Movers.FlowControlled_m_flow pum(
