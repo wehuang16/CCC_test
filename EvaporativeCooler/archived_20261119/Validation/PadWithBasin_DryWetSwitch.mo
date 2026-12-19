@@ -140,7 +140,7 @@ annotation (
   Documentation(info="<html>
 <p>
 This model validates the direct evaporative cooler model
-<a href=\"modelica://Buildings.Fluid.Humidifiers.EvaporativeCoolers.Direct\">
+<a href=\"modelica://CCC_test.EvaporativeCooler.archived_20261130.Direct\">
 Buildings.Fluid.Humidifiers.EvaporativeCoolers.Direct</a> by switching between the
 dry and wet modes.
 </p>

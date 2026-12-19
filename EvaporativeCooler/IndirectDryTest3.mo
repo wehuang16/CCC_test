@@ -167,16 +167,17 @@ model IndirectDryTest3 "Indirect dry evaporative cooler"
       realFalse=1)
     annotation (Placement(transformation(extent={{-160,30},{-140,50}})));
 protected
-  Buildings.Fluid.Humidifiers.EvaporativeCoolers.Direct dirEvaCoo(
+  archived_20261130.Direct dirEvaCoo(
     redeclare final package Medium = Medium2,
     final padAre=padAre,
-    per(final efficiency=per.efficiency,
+    per(
+      final efficiency=per.efficiency,
       final v_nominal=per.v_nominal,
       final dp_nominal=per.dp_nominal,
       final n=per.n))
     "Direct evaporative cooler for representing the cooling effect on the secondary air"
-    annotation (Placement(transformation(origin={-50,-60},
-                                                         extent={{-10,-10},{10,10}})));
+    annotation (Placement(transformation(origin={-50,-60}, extent={{-10,-10},{
+            10,10}})));
   archived_20261130.DryCoil.DryCoil dryCoil(redeclare package Medium = Medium1,
       dat=dat)
     "Heat exchanger for heat transfer between primary and secondary air"
@@ -250,7 +251,7 @@ Model for an indirect dry evaporative cooler.
 </p>
 <p>
 This model contains two components, a direct evaporative cooler 
-(<a href=\"modelica://Buildings.Fluid.Humidifiers.EvaporativeCoolers.Direct\">
+(<a href=\"modelica://CCC_test.EvaporativeCooler.archived_20261130.Direct\">
 Buildings.Fluid.Humidifiers.EvaporativeCoolers.Direct</a>) 
 and a heat exchanger with constant effectiveness
 (<a href=\"modelica://Buildings.Fluid.HeatExchangers.ConstantEffectiveness\">

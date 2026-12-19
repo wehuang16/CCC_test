@@ -201,7 +201,7 @@ Model for an indirect dry evaporative cooler.
 </p>
 <p>
 This model contains two components, a direct evaporative cooler 
-(<a href=\"modelica://Buildings.Fluid.Humidifiers.EvaporativeCoolers.Direct\">
+(<a href=\"modelica://CCC_test.EvaporativeCooler.archived_20261130.Direct\">
 Buildings.Fluid.Humidifiers.EvaporativeCoolers.Direct</a>) 
 and a heat exchanger with constant effectiveness
 (<a href=\"modelica://Buildings.Fluid.HeatExchangers.ConstantEffectiveness\">

@@ -98,7 +98,7 @@ model IndirectDry
       Placement(transformation(extent={{320,-50},{360,-10}}),
         iconTransformation(extent={{-2,-84},{38,-44}})));
 protected
-  Buildings.Fluid.Humidifiers.EvaporativeCoolers.Direct dirEvaCoo(
+  archived_20261130.Direct dirEvaCoo(
     redeclare final package Medium = Medium2,
     final padAre=padAre,
     per(
